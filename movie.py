@@ -330,8 +330,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p.add_argument(
         "--codec",
-        default="libx265",
-        help="FFmpeg video codec (default: libx265).",
+        default="libx264",
+        help="FFmpeg video codec (default: libx264).",
     )
     p.add_argument(
         "--quality",
